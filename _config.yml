@@ -1,0 +1,8 @@
+theme: minima
+title: Family Recipes App Wiki
+description: LLM-powered knowledge base for gercamjr/family-recipes-app development
+baseurl: ""
+url: "https://gercamjr.github.io"
+paginate: 10
+plugins:
+  - jekyll-paginate

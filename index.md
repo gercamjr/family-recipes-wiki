@@ -1,14 +1,1 @@
-# Wiki Index
-
-> Content catalog. Every wiki page listed under its type with a one-line summary.
-> Read this first to find relevant pages for any query.
-> Last updated: 2026-04-07 | Total pages: 0
-
-## Entities
-<!-- Alphabetical within section -->
-
-## Concepts
-
-## Comparisons
-
-## Queries
+---\nlayout: default\npermalink: /index.html\n---\n\n# Wiki Index\n\n> Content catalog. Every wiki page listed under its type with a one-line summary.\n> Read this first to find relevant pages for any query.\n> Last updated: 2026-04-07 | Total pages: 6\n\n## Entities\n<!-- Alphabetical within section -->\n- [[family-recipes-app]] Full-stack PWA monorepo for secure family recipe management (React/Node/Prisma/Postgres).\n- [[gercamjr]] GitHub user and repo owner.\n- [[google-vision-api]] Cloud OCR service for handwritten/printed recipes (EN/ES).\n\n## Concepts\n- [[ocr-recipe-extraction-feature]] 6-week AI upload feature; Week 1 DB schema complete, GCP setup pending.\n\n## Comparisons\n\n## Queries\n- [[research-family-recipes-app]] Synthesized overview of repo status, stack, OCR progress (table).
